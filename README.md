@@ -29,8 +29,8 @@ npm run dev          # http://localhost:3000
 | Unit tests (Vitest)   | `npm test`                                    |
 | End-to-end tests      | `npm run build && npm run test:e2e`           |
 
-GitHub Actions runs all of these on every pull request. Vercel builds a preview for each pull request and deploys `main` to [agentcraft.vercel.app](https://agentcraft.vercel.app).
+GitHub Actions runs all of these on every pull request. Once the repo is connected to Vercel, each pull request gets a preview and `main` deploys to [agentcraft.vercel.app](https://agentcraft.vercel.app).
 
 ## Status
 
-Building. A placeholder page is live; Lessons, the case study and the rest of v1 land ticket by ticket.
+Building. The app skeleton and a placeholder page are in place; Lessons, the case study and the rest of v1 land ticket by ticket.

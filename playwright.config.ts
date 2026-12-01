@@ -11,7 +11,10 @@ export default defineConfig({
     baseURL: `http://localhost:${port}`,
     trace: "off",
   },
-  projects: [{ name: "chromium", use: { ...devices["Desktop Chrome"] } }],
+  projects: [
+    { name: "desktop", use: { ...devices["Desktop Chrome"] } },
+    { name: "phone", use: { ...devices["Pixel 7"] } },
+  ],
   // Tests run against the production build, the same output Vercel serves.
   webServer: {
     command: `npm run start -- --port ${port}`,
