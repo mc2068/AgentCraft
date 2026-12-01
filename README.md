@@ -13,6 +13,24 @@ Agentcraft is planned and built with Claude Code, in the open:
 - **The spec**: [`docs/spec/`](docs/spec/) covers the content model, architecture, recording and how this repo proves the work.
 - **The research and prototypes**: [`docs/research/`](docs/research/) and [`prototypes/`](prototypes/).
 
+## Run it locally
+
+Needs Node 22 or later.
+
+```sh
+npm install
+npm run dev          # http://localhost:3000
+```
+
+| Check                 | Command                                       |
+| --------------------- | --------------------------------------------- |
+| Type check            | `npm run typecheck`                           |
+| Lint and format check | `npm run lint` and `npm run format:check`     |
+| Unit tests (Vitest)   | `npm test`                                    |
+| End-to-end tests      | `npm run build && npm run test:e2e`           |
+
+GitHub Actions runs all of these on every pull request. Vercel builds a preview for each pull request and deploys `main` to [agentcraft.vercel.app](https://agentcraft.vercel.app).
+
 ## Status
 
-Planning. The live site and the "How Agentcraft was built" case study come with launch.
+Building. A placeholder page is live; Lessons, the case study and the rest of v1 land ticket by ticket.
