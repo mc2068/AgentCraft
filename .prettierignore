@@ -1,0 +1,15 @@
+.next
+out
+build
+coverage
+playwright-report
+test-results
+node_modules
+package-lock.json
+# Planning docs and HTML prototypes are written by hand; keep them out of formatting.
+docs
+prototypes
+CONTEXT.md
+README.md
+CLAUDE.md
+AGENTS.md
